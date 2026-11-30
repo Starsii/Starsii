@@ -6,3 +6,7 @@ I am currently pursuing a bachelor's in computer science with hands-on experienc
 ------------------------------------------------------------------------------------------------------
 
 Find me on Linkedin : www.linkedin.com/in/estrella-anguiano23
+
+------------------------------------------------------------------------------------------------------
+
+
