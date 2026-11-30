@@ -5,6 +5,21 @@ I am currently pursuing a bachelor's in computer science with hands-on experienc
 
 ------------------------------------------------------------------------------------------------------
 
+## Technical Skills
+
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,react,figma)](https://skillicons.dev)
+
+------------------------------------------------------------------------------------------------------
+
+## What I been up to...
+
+🔭 Currently working on: Building component libraries and AI-integrated interfaces as a UX/UI & Frontend Apprentice.
+
+🎓 Studying: Engineering at UIC.
+
+🎨 Design meets Code: Turning Figma prototypes into accessible React & TypeScript applications.
+
+
 Find me on Linkedin : www.linkedin.com/in/estrella-anguiano23
 
 ------------------------------------------------------------------------------------------------------
